@@ -1,0 +1,36 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+Pillow>=8.0.0
+matplotlib>=3.5.0
+
+# Detectron2 (install separately)
+# pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cu118/torch2.2/index.html
+
+# Web interface
+streamlit>=1.28.0
+
+# Configuration and utilities
+PyYAML>=6.0
+pathlib2>=2.3.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+mypy>=1.0.0
+
+# Optional: Jupyter notebook support
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Optional: Additional visualization
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Optional: Image processing enhancements
+scikit-image>=0.19.0
+imageio>=2.19.0

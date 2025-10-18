@@ -1,0 +1,34 @@
+# Panoptic Segmentation Configuration
+
+# Model Configuration
+model:
+  name: "COCO-PanopticSegmentation/panoptic_fpn_R_101_3x.yaml"
+  confidence_threshold: 0.5
+  device: "auto"  # auto, cuda, cpu
+
+# Data Configuration
+data:
+  input_dir: "data/input"
+  output_dir: "data/output"
+  supported_formats: ["jpg", "jpeg", "png", "bmp", "tiff"]
+  max_image_size: 2048
+
+# Visualization Configuration
+visualization:
+  figure_size: [12, 8]
+  save_results: true
+  show_results: true
+  colormap: "viridis"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/panoptic_segmentation.log"
+
+# Web App Configuration
+web_app:
+  host: "0.0.0.0"
+  port: 8501
+  debug: false
+  title: "Panoptic Segmentation Demo"
